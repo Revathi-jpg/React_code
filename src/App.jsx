@@ -13,6 +13,7 @@ export default function App() {
       {/* <Doctors/> */}
 
       {/* <AddDoctor/>  */}
+      {/* Doctors logic */}
 
        {/* <DoctorCard name="radhi" age="28" gender="female" specialization="heart"/>
       <DoctorCard name="neeru" age="18" gender="female" specialization="kindey"/>
