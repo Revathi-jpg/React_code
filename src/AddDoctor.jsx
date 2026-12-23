@@ -11,7 +11,7 @@ export default function AddDoctor() {
     }
   return (
     
-      <div className="container-fuild ">
+      <div className="container ">
         <div className='col-12 col-md-6'>
       <div className=' mb-3 '>
         <label htmlFor=''className='form-label'>Enter your Doctor Name:</label>
